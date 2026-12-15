@@ -10,5 +10,5 @@ target_include_directories(standard_utility PUBLIC
 )
 
 target_link_libraries(standard_utility PUBLIC
-    sqlite3
+    vcpkg_sqlite3
 )
